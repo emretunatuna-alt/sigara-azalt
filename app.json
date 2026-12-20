@@ -2,14 +2,14 @@
   "expo": {
     "name": "Sigara Azalt",
     "slug": "sigara-azalt",
-    "version": "1.0.4",
+    "version": "1.0.5",
     "orientation": "portrait",
     "icon": "./icon.png.jpeg",
     "userInterfaceStyle": "light",
     "splash": {
       "image": "./icon.png.jpeg",
       "resizeMode": "contain",
-      "backgroundColor": "#f0f7ee" 
+      "backgroundColor": "#f0f7ee"
     },
     "android": {
       "adaptiveIcon": {
@@ -17,7 +17,7 @@
         "backgroundColor": "#f0f7ee"
       },
       "package": "com.emretunatuna.sigaraazalt",
-      "versionCode": 12
+      "versionCode": 13
     },
     "plugins": [
       [
@@ -31,9 +31,9 @@
         "expo-build-properties",
         {
           "android": {
-            "compileSdkVersion": 35,
-            "targetSdkVersion": 35,
-            "buildToolsVersion": "35.0.0"
+            "compileSdkVersion": 36,
+            "targetSdkVersion": 36,
+            "buildToolsVersion": "36.0.0"
           }
         }
       ]
